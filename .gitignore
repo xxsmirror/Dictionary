@@ -14,3 +14,6 @@ __pycache__/
 
 # Logs
 *.log
+
+# Tool-specific ignore (duplicate of .gitignore for Cline)
+.clineignore
